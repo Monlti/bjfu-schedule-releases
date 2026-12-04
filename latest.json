@@ -1,7 +1,7 @@
 {
   "version": "1.1.4",
   "build": 11,
-  "notes": "- 修复 Android 课程详情、课程编辑、宿舍绑定和其他底部弹窗的背景磨砂。\n- 校历和时间表预览跟随全局材质设置，支持柔和模糊、液态玻璃和纯色。",
-  "publishedAt": "2026-12-04T14:27:21.9253129Z",
-  "downloadUrl": "https://github.com/Monlti/bjfu-schedule-releases/releases/download/v1.1.4/BJFU-Schedule-1.1.4-arm64-v8a.apk"
+  "notes": "- 修复 Android 课程详情、课程编辑、宿舍绑定等底部弹窗的背景磨砂。\n- 校历和时间表预览跟随全局材质设置。\n\nAndroid ARM64 · build 11",
+  "publishedAt": "2026-12-04T14:32:44.000Z",
+  "downloadUrl": "https://yunpan.bjfu.edu.cn/link/AA53CE6AE1AC2F4E4EBDC3B14111791083"
 }
