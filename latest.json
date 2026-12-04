@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
-  "build": 10,
-  "notes": "1. 修复检查更新命中 jsDelivr 旧缓存的问题，改用实时版本列表 + 精确 Tag 清单，发版后可即时检测到新版\n2. 调整「柔和模糊」默认档透明度与模糊半径，恢复底栏、弹窗与底部抽屉的清晰毛玻璃模糊效果",
-  "publishedAt": "2026-12-04T12:50:16.000Z",
-  "downloadUrl": "https://yunpan.bjfu.edu.cn/link/AA53CE6AE1AC2F4E4EBDC3B14111791083"
+  "version": "1.1.4",
+  "build": 11,
+  "notes": "- 修复 Android 课程详情、课程编辑、宿舍绑定和其他底部弹窗的背景磨砂。\n- 校历和时间表预览跟随全局材质设置，支持柔和模糊、液态玻璃和纯色。",
+  "publishedAt": "2026-12-04T14:27:21.9253129Z",
+  "downloadUrl": "https://github.com/Monlti/bjfu-schedule-releases/releases/download/v1.1.4/BJFU-Schedule-1.1.4-arm64-v8a.apk"
 }
